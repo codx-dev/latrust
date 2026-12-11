@@ -1,0 +1,7 @@
+[package]
+name = "latrust-ml-dsa"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]

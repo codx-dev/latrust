@@ -1,0 +1,22 @@
+[package]
+name = "latrust-ml-kem"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[features]
+cuda = []
+
+[dependencies]
+bytes.workspace = true
+sha3.workspace = true
+shake.workspace = true
+
+[dev-dependencies]
+libcrux-ml-kem = { version = "0.0.13", default-features = false, features = ["mlkem768"] }
+# Deterministic encapsulation lets the benchmark prepare randomness before timing.
+ml-kem = { version = "0.3.7", features = ["hazmat"] }
+proptest = "1.12.0"
+
+[target.'cfg(target_arch = "x86_64")'.dev-dependencies]
+libcrux-ml-kem = { version = "0.0.13", default-features = false, features = ["simd256"] }
