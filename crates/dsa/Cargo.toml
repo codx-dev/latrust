@@ -3,5 +3,11 @@ name = "latrust-ml-dsa"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
+readme.workspace = true
+license.workspace = true
+repository.workspace = true
+categories = ["cryptography", "no-std"]
+keywords = ["crypto", "kyber", "lattice", "post-quantum"]
+description = "ML-KEM-768 experimental implementation."
 
 [dependencies]
